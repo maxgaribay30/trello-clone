@@ -1,0 +1,33 @@
+# ─── Python ──────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# ─── Environment Variables (NEVER commit these!) ─
+.env
+*.env
+
+# ─── Node / React ────────────────────────────────
+node_modules/
+dist/
+.vite/
+
+# ─── OS Files ────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Editor ──────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+
+# ─── Database ────────────────────────────────────
+*.sqlite3

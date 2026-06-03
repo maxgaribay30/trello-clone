@@ -1,0 +1,67 @@
+.page {
+  height: calc(100vh - 60px);
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, var(--board-bg, var(--accent)) 0%, #0f1117 60%);
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.board {
+  display: flex;
+  gap: 14px;
+  padding: 0 24px 24px;
+  overflow-x: auto;
+  flex: 1;
+  align-items: flex-start;
+}
+
+.addListBtn {
+  min-width: 200px;
+  height: 46px;
+  background: rgba(255,255,255,0.08);
+  border: 1px dashed rgba(255,255,255,0.2);
+  color: var(--text);
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 14px;
+  font-family: var(--font-body);
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+.addListBtn:hover { background: rgba(255,255,255,0.14); }
+
+.newListForm {
+  min-width: 200px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.newListActions {
+  display: flex;
+  gap: 6px;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  padding: 80px;
+  color: var(--text-muted);
+}
