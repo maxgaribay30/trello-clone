@@ -2,7 +2,7 @@ import axios from 'axios'
 
 // All API calls go through this instance
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: import.meta.env.VITE_API_URL ? `${import.meta.env.VITE_API_URL}/api` : '/api',
 })
 
 // Automatically attach the JWT token to every request
